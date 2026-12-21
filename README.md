@@ -1,7 +1,7 @@
 # Hi, I'm Nathan Boudry 👋
 
 4th-year engineering student at **JUNIA ISEN (Lille)**, specializing in software engineering, information systems and cybersecurity.
-I build **DeFi lending systems and on-chain tooling**, and I'm looking for a **3-month on-site internship from mid-May 2027**.
+I build **DeFi lending systems and on-chain tooling**, and I'm looking for a **3-month on-site or hybrid internship from mid-May 2027**.
 
 ### 🔧 What I'm working on
 - **[defi-lending-simulator](https://github.com/Nathan-bdry/defi-lending-simulator)**: overcollateralized lending engine (health factor, kinked interest rates, liquidations), Java 21, 64 tests
