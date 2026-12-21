@@ -8,7 +8,7 @@ I build **DeFi lending systems and on-chain tooling**, and I'm looking for a **3
 - Currently: porting the lending engine to **Solidity + Foundry** (fuzz & invariant tests, testnet deployment)
 
 ### 🧰 Stack
-Java · TypeScript · Python · Solidity (learning) · Foundry · Git
+Java · TypeScript · Python · Solidity · Foundry · Git
 
 ### 🎯 Interests
 DeFi protocol design, smart contract security, formal verification, and value exchange between AI agents.
